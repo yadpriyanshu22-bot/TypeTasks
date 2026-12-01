@@ -1,0 +1,25 @@
+{
+  "name": "typetasks",
+  "version": "1.0.0",
+  "description": "",
+  "main": "model.js",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yadpriyanshu22-bot/TypeTasks.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "types": "./model.d.ts",
+  "bugs": {
+    "url": "https://github.com/yadpriyanshu22-bot/TypeTasks/issues"
+  },
+  "homepage": "https://github.com/yadpriyanshu22-bot/TypeTasks#readme"
+}
