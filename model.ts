@@ -1,13 +1,13 @@
 
-type TaskStatus = "todo" | "in-progress" | "done";
+export type TaskStatus = "todo" | "in-progress" | "done";
 
-interface Task {
+export interface Task {
     id: number;
     title: string;
     status: TaskStatus;
 }
 
-function addTask(tasks: Task[], title: string): Task[] {
+export function addTask(tasks: Task[], title: string): Task[] {
     const newTask: Task = {
         id: tasks.length > 0
             ? Math.max(...tasks.map(task => task.id)) + 1
@@ -19,7 +19,7 @@ function addTask(tasks: Task[], title: string): Task[] {
     return [...tasks, newTask];
 }
 
-function completeTask(tasks: Task[], id: number): Task[] {
+export function completeTask(tasks: Task[], id: number): Task[] {
     return tasks.map(task =>
         task.id === id
             ? { ...task, status: "done" }
@@ -27,11 +27,10 @@ function completeTask(tasks: Task[], id: number): Task[] {
     );
 }
 
-function filterByStatus(tasks: Task[], status: TaskStatus): Task[] {
+export function filterByStatus(tasks: Task[], status: TaskStatus): Task[] {
     return tasks.filter(task => task.status === status);
 }
 
-// Extra operation
-function deleteTask(tasks: Task[], id: number): Task[] {
+export function deleteTask(tasks: Task[], id: number): Task[] {
     return tasks.filter(task => task.id !== id);
 }
